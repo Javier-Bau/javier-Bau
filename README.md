@@ -5,5 +5,5 @@
 I don't like black boxes. I'm currently finishing my Computer Science degree while diving deep into microarchitecture, simulators, RTL design, and hardware-software co-design.
 
 ### Tech Stack
-- **Languages:** `C` · `C++` · `VHDL` · `Python` · `Java` · `Bash`
-- **Playground:** `RISC-V (RVV)` · `gem5` · `QEMU` · `Linux Kernel`
+- **Languages:** `C` · `C++` · `Python` · `Java` · `Bash` · `VHDL`
+- **Playground:** `RISC-V (RVV)` · `gem5` · `Linux` · `QEMU/TCG plugins` · `Linux kernel`
